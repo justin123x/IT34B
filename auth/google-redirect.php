@@ -1,6 +1,9 @@
 <?php
 require_once __DIR__ . '/../config/config.php';
 
+// Debug
+error_log("google-redirect: session_id=" . session_id() . ", state=" . ($_SESSION['oauth_state'] ?? 'not set'));
+
 $client = new Google_Client();
 $client->setClientId(GOOGLE_CLIENT_ID);
 $client->setClientSecret(GOOGLE_CLIENT_SECRET);
