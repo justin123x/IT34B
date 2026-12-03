@@ -8,7 +8,7 @@ function generateCsrfToken()
             random_bytes(32)
         );
     }
-
+ 
     return $_SESSION['csrf_token'];
 }
 
